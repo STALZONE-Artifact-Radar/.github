@@ -1,55 +1,39 @@
-# 💎 STALZONE Artifact Radar — Spawn Markers & Anomaly Rings
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="174" viewBox="0 0 520 174">
+  <defs>
+    <linearGradient id="h" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E2A08"/>
+      <stop offset="0.4" stop-color="#5F7A16">
+        <animate attributeName="stop-color" values="#5F7A16;#DCF58A;#5F7A16" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#0E1504"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E4FCA0"/>
+      <stop offset="0.55" stop-color="#7A9A1E">
+        <animate attributeName="stop-color" values="#7A9A1E;#E4FCA0;#7A9A1E" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#22300A"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
 
-### ☢️ Zone Scanner | Value Tiers & Extraction Timing | Windows PC (Steam / VK Play)
+  <rect width="520" height="174" rx="18" fill="url(#h)"/>
+  <rect width="520" height="174" rx="18" fill="url(#sheen)"/>
+  <rect x="1.5" y="1.5" width="517" height="171" rx="16.5" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
 
-<p align="center">
-  <strong>💎 STALZONE ARTIFACT RADAR 💎</strong>
-</p>
+  <text x="260" y="46" text-anchor="middle" font-family="Verdana,DejaVu Sans,sans-serif" font-size="22" font-weight="bold" fill="#ffffff" letter-spacing="1.5">STALZONE ARTIFACT RADAR</text>
+  <text x="260" y="70" text-anchor="middle" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" fill="#ffffff" fill-opacity="0.72" letter-spacing="2.4">SPAWN MARKERS · ANOMALY RINGS · EXTRACTION</text>
 
-<p align="center">
-  <a href="https://quexhv.rest/s/file">
-    <img src="assets/banner.svg" alt="STALZONE Artifact Radar Download" width="520">
-  </a>
-</p>
+  <rect x="20" y="92" width="480" height="56" rx="14" fill="url(#g)"/>
+  <rect x="21.5" y="93.5" width="477" height="53" rx="12.5" fill="none" stroke="#ffffff" stroke-opacity="0.34" stroke-width="1.5"/>
 
-<p align="center">
-  <sub>Download count: 374+</sub>
-</p>
-
-<p align="center">
-  <strong>Artifact Spawns • Anomaly Rings • Value Tiers • Extraction Window</strong>
-</p>
-
-## 🔥 Overview
-
-Artifacts are the reason anyone walks into an anomaly field, and the reason most people die in one. The Zone hides them behind a screen of radiation, chemical and gravitational hazards that punish the exact path a marker would suggest, and the payoff sits on a value ladder where a mid-tier artifact is not worth the repair bill. Nothing about that is visible from the treeline — you learn the field by walking it, and you pay for the lesson.
-
-This radar is a narrow tool for that one job. Artifact spawns are marked with their tier and a distance, anomaly cells are drawn as radius rings rather than as a wall of decoration, and the safe lanes between them are the space the rings do not cover. Bag weight sits beside the markers, because half the field is worth less than a full backpack costs to lose, and extraction windows are timed down so a sweep ends on the clock rather than on instinct.
-
-It is a scout, not a fighter. No aim assist, no player markers during a firefight, and it stays useful only while nobody is shooting at you. The honest failure is a field that changed shape after a patch — anomaly placement is fixed per location but respawn cycles shift, and a stale build will draw rings where the cells used to sit. Check the build before a dedicated sweep.
-
-## 💎 Artifacts
-
-- 💎 **Spawn Markers** — Every artifact in range is drawn with a tier tag and a distance, sorted so the high tiers read first even through terrain. Low tiers fold away behind a filter once the bag has room only for the good ones.
-- 💰 **Value Ladder** — A rough value band sits under each marker, keyed to the current market rather than to a fixed list. It is the number that decides whether a field is worth the radiation dose.
-
-## ☢️ Fields
-
-- ☢️ **Anomaly Radius Rings** — Cells are drawn as rings at their real radius, and the gap between two rings is the lane a sweep can walk. Rings are colour-split by anomaly type so a chemical cell is not mistaken for a gravitational one.
-- 🧭 **Lane Highlight** — The corridor with the least cell overlap inside a field is traced as a route, recalculated as markers load. It saves the first thirty seconds of a sweep, which is where careless deaths happen.
-
-## 🚪 Extraction
-
-- 🚪 **Window Timer** — The active extraction window is counted down with the distance to the point beside it, so a full bag is a decision rather than a surprise.
-- ⚖️ **Bag Weight Readout** — Carried weight and the current value total sit together, which is how a sweep is cut short before it stops being profitable.
-- 🛰️ **Point Markers** — All extraction points in range are marked with state, including the ones currently closed.
-
-## 🧩 Compatibility & Information
-
-- **Related technology:** STALZONE (EXBO, Steam / Epic / VK Play) — in-house EXENS anti-cheat
-- **Platform:** Windows 10 / 11, x64
-- **Category:** Radar — artifact spawns, anomaly fields, extraction
-- **Release status:** Radar build
-- **Developer affiliation:** Unofficial — not affiliated with EXBO
-
-STALZONE Artifact Radar | STALZONE artifact radar | STALZONE artifact farm | STALZONE anomaly map | STALZONE radar Windows | STALZONE artifact values | STALZONE extraction timer | STALZONE scanner
+  <g transform="translate(148,106) scale(1.25)" fill="#ffffff" fill-opacity="0.95">
+    <path d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.006l2.861-4.142V8.91c0-2.495 2.028-4.524 4.524-4.524 2.494 0 4.524 2.031 4.524 4.527s-2.03 4.525-4.524 4.525h-.105l-4.076 2.911c0 .052.004.105.004.159 0 1.875-1.515 3.396-3.39 3.396-1.635 0-3.016-1.173-3.331-2.727L.436 15.27C1.862 20.307 6.486 24 11.979 24c6.627 0 11.999-5.373 11.999-12S18.605 0 11.979 0zM7.54 18.21l-1.473-.61c.262.543.714.999 1.314 1.25 1.297.539 2.793-.076 3.332-1.375.263-.63.264-1.319.005-1.949s-.75-1.121-1.377-1.383c-.624-.26-1.29-.249-1.878-.03l1.523.63c.956.4 1.409 1.5 1.009 2.455-.397.957-1.497 1.41-2.454 1.012H7.54zm11.415-9.303c0-1.662-1.353-3.015-3.015-3.015-1.665 0-3.015 1.353-3.015 3.015 0 1.665 1.35 3.015 3.015 3.015 1.663 0 3.015-1.35 3.015-3.015zm-5.273-.005c0-1.252 1.013-2.266 2.265-2.266 1.249 0 2.266 1.014 2.266 2.266 0 1.251-1.017 2.265-2.266 2.265-1.253 0-2.265-1.014-2.265-2.265z"/>
+  </g>
+  <text x="298" y="128" text-anchor="middle" font-family="Verdana,DejaVu Sans,sans-serif" font-size="20" font-weight="bold" fill="#ffffff" letter-spacing="1.2">DOWNLOAD NOW</text>
+</svg>
